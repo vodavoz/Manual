@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/Manual">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849954001375">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849954719809">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -39,11 +39,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/logo.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849954001375" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849954719809" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849954001375" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849954719809" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849954001375" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849954719809" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.849954719809" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -205,7 +206,9 @@
 </span> - доступный остаток товара.</p>
 <doc-panel id="пример-ответа" collapsed>
     <template #title>Пример ответа</template>
-<p>[
+<div class="codeblock-wrapper"><doc-codeblock>
+<pre translate="no" class="language-json"><code v-pre class="language-json">
+[
 {
 &quot;source&quot;: &quot;1с&quot;,
 &quot;updated_at&quot;: &quot;2026-12-07T10:16:49Z&quot;,
@@ -227,7 +230,7 @@
 },
 {
 &quot;id&quot;: &quot;4&quot;,
-&quot;name&quot;: &quot;Чай &quot;Ахмат&quot;&quot;,
+&quot;name&quot;: &quot;Чай \&quot;Ахмат\&quot;&quot;,
 &quot;quantity&quot;: 19
 },
 {
@@ -252,7 +255,12 @@
 }
 ]
 }
-]</p>
+]
+
+
+
+</code></pre>
+</doc-codeblock></div>
 </doc-panel>
 
                 
@@ -320,6 +328,6 @@
 
     <div id="retype-overlay-target"></div>
 
-        <script data-cfasync="false">window.__DOCS__ = { "title": "Выгрузка номенклатуры и остатков.", level: 3, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с.md" }</script>
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Выгрузка номенклатуры и остатков.", level: 3, icon: "file", hasPrism: true, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с.md" }</script>
 </body>
 </html>
