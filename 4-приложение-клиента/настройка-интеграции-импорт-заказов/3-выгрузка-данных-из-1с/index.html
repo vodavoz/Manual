@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/Manual">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.846570780572">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849954001375">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
 
     <!-- Primary Meta Tags -->
-    <title>Выгрузка данных из 1с</title>
-    <meta name="title" content="Выгрузка данных из 1с">
+    <title>Выгрузка номенклатуры и остатков.</title>
+    <meta name="title" content="Выгрузка номенклатуры и остатков.">
+    <meta name="description" content="Вызываемый метод">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://vodavoz.github.io/Manual/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с/">
@@ -21,14 +22,16 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vodavoz.github.io/Manual/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с/">
-    <meta property="og:title" content="Выгрузка данных из 1с">
+    <meta property="og:title" content="Выгрузка номенклатуры и остатков.">
+    <meta property="og:description" content="Вызываемый метод">
     <meta property="og:site_name" content="Работа с программой">
     <meta property="og:locale" content="en_US">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://vodavoz.github.io/Manual/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с/">
-    <meta name="twitter:title" content="Выгрузка данных из 1с">
+    <meta name="twitter:title" content="Выгрузка номенклатуры и остатков.">
+    <meta name="twitter:description" content="Вызываемый метод">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://vodavoz.github.io/Manual/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с.md">
@@ -36,11 +39,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../static/logo.png" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.846570780572" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849954001375" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.846570780572" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849954001375" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.846570780572" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849954001375" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -171,7 +174,7 @@
                         </li>
                         <li class="pr-4">
                             <a href="../../../4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с/" class="pr-4">
-                                Выгрузка данных из 1​с
+                                Выгрузка номенклатуры и остатков.
                             </a>
                         </li>
                     </ol>
@@ -180,11 +183,77 @@
                 <doc-page-actions></doc-page-actions>
 
                 <!-- Page content  -->
-<h1 id="выгрузка-данных-из-1с">Выгрузка данных из 1с</h1>
+<h1 id="выгрузка-номенклатуры-и-остатков">Выгрузка номенклатуры и остатков.</h1>
 <div class="-mt-3 mb-12 flex flex-wrap text-sm text-gray-400 dark:text-dark-350 items-center">
-    <div class="flex items-center shrink-0">Published&nbsp;<span>2023-07-12</span></div>
+    <div class="flex items-center shrink-0">Published&nbsp;<span>2026-12-07</span></div>
 </div>
 
+<p>Вызываемый метод</p>
+<p><a href="http://92.241.103.47:8006/VodaVoz_DEMO_mobile/hs/AquaDeliveri/GetBalanceNomen?date=2026-11-20" class="outbound" target="_blank"><span>http://92.241.103.47:8006/VodaVoz_DEMO_mobile/hs/AquaDeliveri/GetBalanceNomen?date=2026-11-20</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></p>
+<p>Обязательный параметр <span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-light-text bg-badge-light border border-badge-light-border h-6 px-2 text-xs rounded-md">
+    <span>date</span>
+</span> .</p>
+<p>Возвращает массив с номенклатурой.</p>
+<p><span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-light-text bg-badge-light border border-badge-light-border h-6 px-2 text-xs rounded-md">
+    <span>id</span>
+</span> - внешний идентификатор номенклатуры. используется при передаче заказа в базу 1с/</p>
+<p><span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-light-text bg-badge-light border border-badge-light-border h-6 px-2 text-xs rounded-md">
+    <span>name</span>
+</span> - внутреннее название товара.</p>
+<p><span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-light-text bg-badge-light border border-badge-light-border h-6 px-2 text-xs rounded-md">
+    <span>quantity</span>
+</span> - доступный остаток товара.</p>
+<doc-panel id="пример-ответа" collapsed>
+    <template #title>Пример ответа</template>
+<p>[
+{
+&quot;source&quot;: &quot;1с&quot;,
+&quot;updated_at&quot;: &quot;2026-12-07T10:16:49Z&quot;,
+&quot;items&quot;: [
+{
+&quot;id&quot;: &quot;1&quot;,
+&quot;name&quot;: &quot;Тара ПК&quot;,
+&quot;quantity&quot;: 630
+},
+{
+&quot;id&quot;: &quot;2&quot;,
+&quot;name&quot;: &quot;ВВ первой категории&quot;,
+&quot;quantity&quot;: -157
+},
+{
+&quot;id&quot;: &quot;3&quot;,
+&quot;name&quot;: &quot;ВВ Кофейная&quot;,
+&quot;quantity&quot;: 108
+},
+{
+&quot;id&quot;: &quot;4&quot;,
+&quot;name&quot;: &quot;Чай &quot;Ахмат&quot;&quot;,
+&quot;quantity&quot;: 19
+},
+{
+&quot;id&quot;: &quot;5&quot;,
+&quot;name&quot;: &quot;ВВ Премиум&quot;,
+&quot;quantity&quot;: -96
+},
+{
+&quot;id&quot;: &quot;6&quot;,
+&quot;name&quot;: &quot;Вода кемерово&quot;,
+&quot;quantity&quot;: 0
+},
+{
+&quot;id&quot;: &quot;7&quot;,
+&quot;name&quot;: &quot;Кристальная 19 КЧВ&quot;,
+&quot;quantity&quot;: -1
+},
+{
+&quot;id&quot;: &quot;8&quot;,
+&quot;name&quot;: &quot;Воронежская&quot;,
+&quot;quantity&quot;: -1
+}
+]
+}
+]</p>
+</doc-panel>
 
                 
                 <!-- Required only on API pages -->
@@ -251,6 +320,6 @@
 
     <div id="retype-overlay-target"></div>
 
-        <script data-cfasync="false">window.__DOCS__ = { "title": "Выгрузка данных из 1с", level: 3, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с.md" }</script>
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Выгрузка номенклатуры и остатков.", level: 3, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/4-приложение-клиента/настройка-интеграции-импорт-заказов/3-выгрузка-данных-из-1с.md" }</script>
 </body>
 </html>
